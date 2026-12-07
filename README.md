@@ -27,7 +27,7 @@
 
 **常看的上游项目**
 
-推理引擎：vLLM · SGLang · TensorRT-LLM · lmdeploy
-算子与编译：Triton · TileLang · CUTLASS · FlashAttention · TVM
-RL 训练：verl · slime · Areal · MindSpeed-RL
-调度与容器：Kubernetes · Volcano · Koordinator · Kueue · containerd
+- 推理引擎：vLLM · SGLang · TensorRT-LLM · lmdeploy
+- 算子与编译：Triton · TileLang · CUTLASS · FlashAttention · TVM
+- RL 训练：verl · slime · Areal · MindSpeed-RL
+- 调度与容器：Kubernetes · Volcano · Koordinator · Kueue · containerd
