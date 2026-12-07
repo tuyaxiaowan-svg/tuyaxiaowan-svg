@@ -19,6 +19,12 @@
 
 ---
 
+**开源项目导航**
+
+整理了 [AI Infra 开源项目导航](https://github.com/tuyaxiaowan-svg/ai-infra-open-source-map)：按推理引擎、算子与编译、训练与 RL、调度与容器、内核与可观测、自动化与评测六个方向，收录 45 个开源项目，附定位、建议读法与贡献入口。
+
+---
+
 **常看的上游项目**
 
 推理引擎：vLLM · SGLang · TensorRT-LLM · lmdeploy
